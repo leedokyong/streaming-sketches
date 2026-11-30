@@ -1,0 +1,63 @@
+[15:17:28] dataset stats
+[15:17:29] ground truth
+[15:17:30] bloom: query sets
+[15:17:32] bloom b=1 k=1 fpr=0.63150
+[15:17:34] bloom b=2 k=1 fpr=0.39340
+[15:17:36] bloom b=4 k=3 fpr=0.14691
+[15:17:38] bloom b=6 k=4 fpr=0.05615
+[15:17:40] bloom b=8 k=6 fpr=0.02178
+[15:17:43] bloom b=10 k=7 fpr=0.00806
+[15:17:46] bloom b=12 k=8 fpr=0.00304
+[15:17:49] bloom b=16 k=11 fpr=0.00042
+[15:17:53] bloom b=20 k=14 fpr=0.00005
+[15:17:54] bloom b=8 k=1 fpr=0.11653
+[15:17:56] bloom b=8 k=2 fpr=0.04901
+[15:17:58] bloom b=8 k=3 fpr=0.03066
+[15:18:00] bloom b=8 k=4 fpr=0.02452
+[15:18:02] bloom b=8 k=5 fpr=0.02200
+[15:18:05] bloom b=8 k=6 fpr=0.02178
+[15:18:07] bloom b=8 k=7 fpr=0.02263
+[15:18:10] bloom b=8 k=8 fpr=0.02555
+[15:18:13] bloom b=8 k=9 fpr=0.02948
+[15:18:16] bloom b=8 k=10 fpr=0.03356
+[15:18:19] bloom b=8 k=11 fpr=0.04010
+[15:18:22] bloom b=8 k=12 fpr=0.04886
+[15:18:23] bloom overload i=125026 fpr=0.0003
+[15:18:23] bloom overload i=250052 fpr=0.0096
+[15:18:24] bloom overload i=500104 fpr=0.1550
+[15:18:24] bloom overload i=750156 fpr=0.4334
+[15:18:25] bloom overload i=1000209 fpr=0.6755
+[15:18:29] cms w=16 d=4 err=55528.5 cu_err=30140.6
+[15:18:33] cms w=32 d=4 err=26084.7 cu_err=14220.6
+[15:18:37] cms w=64 d=4 err=12079.9 cu_err=6677.5
+[15:18:40] cms w=128 d=4 err=5437.7 cu_err=3003.3
+[15:18:44] cms w=256 d=4 err=2269.5 cu_err=1163.6
+[15:18:48] cms w=512 d=4 err=845.0 cu_err=393.0
+[15:18:52] cms w=1024 d=4 err=255.8 cu_err=105.6
+[15:18:56] cms w=2048 d=4 err=55.3 cu_err=20.5
+[15:19:00] cms w=4096 d=4 err=7.5 cu_err=2.6
+[15:19:04] cms w=8192 d=4 err=0.6 cu_err=0.1
+[15:19:05] cms w=256 d=1 err=3943.0
+[15:19:07] cms w=256 d=2 err=2903.9
+[15:19:08] cms w=256 d=3 err=2495.0
+[15:19:10] cms w=256 d=4 err=2269.5
+[15:19:12] cms w=256 d=5 err=2081.6
+[15:19:14] cms w=256 d=6 err=1949.8
+[15:19:16] cms w=256 d=8 err=1749.6
+[15:19:18] cms w=256 d=10 err=1604.2
+[15:19:19] cms equal-memory w=4096 d=1 err=242.3
+[15:19:21] cms equal-memory w=2048 d=2 err=184.9
+[15:19:22] cms equal-memory w=1024 d=4 err=255.8
+[15:19:25] cms equal-memory w=512 d=8 err=545.6
+[15:19:28] cms equal-memory w=256 d=16 err=1372.2
+[15:19:32] hll seed=0 p12 pairs=1009300 movies=3650
+[15:19:36] hll seed=1 p12 pairs=1037762 movies=3687
+[15:19:40] hll seed=2 p12 pairs=1025119 movies=3777
+[15:19:44] hll seed=3 p12 pairs=1003026 movies=3724
+[15:19:48] hll seed=4 p12 pairs=988106 movies=3643
+[15:19:49] hll timing p=4 0.94s
+[15:19:50] hll timing p=8 0.94s
+[15:19:51] hll timing p=12 0.94s
+[15:19:52] hll timing p=16 0.94s
+[15:19:52] summary: representative configs
+[15:20:45] saved /Users/do/Library/Application Support/Claude/scratch-workspaces/f52e3dd8-3c46-49c9-846b-ed35ac3493c3/44d4c87f-b3ae-464d-9dd5-c08b07cfb037/scratch-2026-11-30-58633f/results/results.json (198s)
